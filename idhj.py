@@ -8,11 +8,11 @@ import threading
 import requests
 import os 
 
-TOKEN = "8238204571:AAHwjUbwx2OS0-yzITqqPqXXVnn3uv-_XCE"
+TOKEN = ""
 bot = telebot.TeleBot(TOKEN)
 
 
-API_KEY = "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"
+API_KEY = ""
 
 def ask_openrouter(question):
     url = "https://openrouter.ai/api/v1/chat/completions"
